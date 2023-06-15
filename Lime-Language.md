@@ -3,5 +3,5 @@ Reference: Elixir
 
 ## Plan
 
-Garbage Collector: NO
-Concurrent: Actor Model
+- Garbage Collector: NO
+- Concurrent: Actor Model
