@@ -1,5 +1,4 @@
-Authors: Quả Chanh
-
+Authors: Quả Chanh <br/>
 Reference: Elixir
 
 ## Plan
