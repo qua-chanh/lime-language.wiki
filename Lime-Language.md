@@ -1,5 +1,3 @@
-# Lime Language
-
 Authors: Quả Chanh
 Reference: Elixir
 
