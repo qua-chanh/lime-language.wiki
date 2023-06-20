@@ -7,18 +7,12 @@ Each Argument of Function must has type at compile time. Return value of Functio
 Ex: Anonymous Function with one Argument Arm and no Guard
 
 ```
-fn validate_age(ages Array<Int8>) -> Bool:
-    ages
-    |> Enum.map(fn (age Int8) -> Bool:
+fn validate_age(ages Int8) -> Bool:
+    f = fn (age Int8) -> Bool:
         age >= 18
-    end)
-    |> Enum.filter(fn (result Bool) -> Bool:
-        !result
-    end)
-    |> case:
-        []: True
-        _: False
     end
+
+    f(ages)
 end
 ```
 
