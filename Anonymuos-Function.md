@@ -13,6 +13,10 @@ fn validate_age(ages Int8) -> Bool:
     end
 
     f(ages)
+
+    a = (ags)
+
+    f <- a
 end
 ```
 
@@ -28,10 +32,18 @@ Ex: Anonymous Function as Return Value
 
 ```
 fn generate_operator(operator String) -> (Int8, Int8) -> Int8:
-    case operator:
-        "+": fn (arg1 Int8, arg2 Int8) -> Int8: arg1 + arg2 end
-        "-": fn (arg1 Int8, arg2 Int8) -> Int8: arg1 - arg2 end
-        "*": fn (arg1 Int8, arg2 Int8) -> Int8: arg1 * arg2 end
-    end
+    fn 
+        ("+") -> (Int8, Int8) -> Int8:
+            fn (arg1 Int8, arg2 Int8) -> Int8: arg1 + arg2 end
+        end
+
+        ("-") -> (Int8, Int8) -> Int8:
+            fn (arg1 Int8, arg2 Int8) -> Int8: arg1 - arg2 end
+        end
+        
+        ("*") -> (Int8, Int8) -> Int8:
+            fn (arg1 Int8, arg2 Int8) -> Int8: arg1 * arg2 end
+        end
+    <- (operator)
 end
 ```
